@@ -112,7 +112,7 @@
     "@vitest/coverage-v8": "3.1.1",
     "autoprefixer": "^10.4.21",
     "bun": "^1.2.2",
-    "drizzle-kit": "^0.27.2",
+    "drizzle-kit": "^0.31.4",
     "esbuild": "^0.24.2",
     "eslint": "^9.24.0",
     "happy-dom": "^17.4.4",
